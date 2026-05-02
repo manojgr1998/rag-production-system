@@ -1,0 +1,48 @@
+#rm -rf venv
+##python3.11 -m venv venv
+#/opt/homebrew/bin/python3.11 -m venv venv
+#source venv/bin/activate
+#python --version 
+#This should print Python 3.11.15
+#pip install -r requirements.txt   
+
+# Core Framework
+#Chainlit is built on top of FastAPI and Uvicorn, it will automatically download and install
+#fastapi==0.110.2
+#uvicorn==0.29.0
+pydantic==2.7.1
+python-dotenv==1.2.2
+
+# AI & Orchestration
+langchain==0.1.16
+langchain-core==0.1.53
+langchain-community==0.0.34
+langsmith==0.1.147
+
+# Database & Models
+langchain-pinecone==0.1.1
+pinecone-client==3.2.2
+langchain-groq==0.1.3
+
+# Document Processing & Embeddings
+pypdf==4.2.0
+sentence-transformers==2.7.0
+
+#UI
+#streamlit==1.33.0
+#requests==2.31.0
+chainlit==1.1.302
+
+
+# to run api.py
+#python -m uvicorn api:app --reload
+
+# to run ui.py
+#python -m streamlit run ui.py
+#chainlit run ui.py -w
+
+#docker build
+#docker build -t enterprise-rag-app .
+# Replace "yourusername" with your actual Docker Hub username or ACR login server
+#docker tag enterprise-rag-app:v1 yourusername/enterprise-rag-app:v1
+#docker push yourusername/enterprise-rag-app:v1
